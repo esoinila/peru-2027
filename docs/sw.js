@@ -1,5 +1,5 @@
 
-const CACHE = "peru-2027-41388117d707";
+const CACHE = "peru-2027-61512aff238a";
 self.addEventListener("install", event => {
   event.waitUntil(
     fetch("precache.json").then(r => r.json()).then(files =>
